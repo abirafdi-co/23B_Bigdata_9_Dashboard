@@ -1,0 +1,88 @@
+{
+  "0": {
+    "name": "Perempuan Mikro – Lender Tunggal",
+    "short": "Lender Tunggal",
+    "color": "#257de0",
+    "priority": "Rendah",
+    "tagline": "Pinjaman kecil perempuan yang didanai oleh 1–2 lender besar; paling cepat terdanai.",
+    "description": "Pada seluruh data: ±49 ribu pinjaman (7,4%). Median pinjaman $325 dengan tenor ±8 bulan. Ciri pembedanya adalah median hanya 1 lender dengan kontribusi ±$200 per lender, jauh di atas ±$30 pada segmen lain. Hampir semua (99,6%) terdanai penuh dengan median 6 hari. Didominasi Filipina (66%), sektor retail dan pangan, serta cicilan tidak tetap (irregular).",
+    "risk": "Pendanaan terkonsentrasi pada sedikit lender besar. Jika lender tersebut berhenti, segmen ini kehilangan sumber dana utamanya.",
+    "strategies": [
+      "Identifikasi lender besar/institusional yang mendanai segmen ini, lalu tawarkan program auto-lend atau kemitraan agar pendanaan berkelanjutan.",
+      "Diversifikasi sumber dana: tampilkan pinjaman ini juga kepada lender kecil supaya tidak bergantung pada 1–2 lender.",
+      "Karena hampir selalu terdanai, segmen ini cocok untuk uji coba produk baru, misalnya kenaikan plafon bertahap bagi peminjam yang lancar membayar.",
+      "Gunakan sebagai cerita sukses dalam pemasaran: perputaran dana yang cepat menarik lender baru."
+    ],
+    "kpis": ["Porsi dana dari lender di luar 5 lender terbesar", "Tingkat peminjam berulang (repeat borrower)", "Median waktu terdanai tetap ≤ 7 hari"],
+    "sdg": "SDG 5.a: akses perempuan terhadap layanan keuangan."
+  },
+  "1": {
+    "name": "Perempuan Mikro – Crowdfunding Inti",
+    "short": "Perempuan Inti",
+    "color": "#f47230",
+    "priority": "Sedang",
+    "tagline": "Tulang punggung platform: 6 dari 10 pinjaman, peminjam perempuan individu yang didanai banyak lender kecil.",
+    "description": "Pada seluruh data: ±401 ribu pinjaman (60,4%). Median pinjaman $400 dengan tenor ±13 bulan. Median 12 lender dengan kontribusi ±$30 per lender, yaitu pola crowdfunding klasik. Sebanyak 98,9% terdanai penuh dengan median 9 hari. Sektor pertanian, pangan, dan retail; negara utama Filipina, Kenya, dan Kamboja.",
+    "risk": "Volume terbesar, sehingga penurunan kecil pada tingkat pendanaan berdampak besar secara absolut.",
+    "strategies": [
+      "Jaga mesin crowdfunding: kirim notifikasi personal kepada lender yang pernah mendanai sektor atau negara yang sama.",
+      "Dorong re-lending: ajak lender menyalurkan kembali dana cicilan yang sudah kembali ke pinjaman baru di segmen ini.",
+      "Bersama field partner, sediakan pelatihan literasi keuangan dan pencatatan usaha digital agar peminjam bisa naik ke plafon lebih besar (SDG 8.3).",
+      "Jadikan segmen ini baseline KPI platform untuk memantau perubahan perilaku lender."
+    ],
+    "kpis": ["% terdanai penuh ≥ 98%", "Median waktu terdanai ≤ 9 hari", "% lender yang melakukan re-lending"],
+    "sdg": "SDG 5.a & SDG 8.3: perempuan pelaku usaha mikro memperoleh akses modal."
+  },
+  "2": {
+    "name": "Wirausaha Laki-laki Individu",
+    "short": "Laki-laki Individu",
+    "color": "#00b894",
+    "priority": "Sedang",
+    "tagline": "Peminjam laki-laki dengan tenor panjang; paling lambat terdanai di antara segmen yang berhasil.",
+    "description": "Pada seluruh data: ±121 ribu pinjaman (18,2%). Median pinjaman $600 dengan tenor ±16 bulan. Sebanyak 95,5% terdanai penuh, tetapi median waktunya 15,8 hari, hampir 2× lebih lama dibanding segmen Perempuan Inti. Pertanian mencakup 36%; negara utama Kenya, El Salvador, Uganda, dan Nigeria. Sekitar 21% memakai cicilan bullet (dibayar sekaligus di akhir).",
+    "risk": "Lebih lambat dan lebih sering gagal terdanai, sehingga peminjam laki-laki berisiko tertinggal dalam akses modal.",
+    "strategies": [
+      "Perbaiki kualitas profil pinjaman: cerita usaha, foto, dan rencana penggunaan dana yang jelas untuk menaikkan minat lender.",
+      "Tawarkan tenor lebih pendek atau pencairan bertahap. Data menunjukkan peluang terdanai penuh turun tajam pada tenor di atas 18 bulan.",
+      "Buat kampanye tematik produktivitas pertanian, karena pertanian adalah sektor terbesar di segmen ini.",
+      "Gunakan matching otomatis dengan lender yang pernah mendanai sektor pertanian atau peminjam laki-laki."
+    ],
+    "kpis": ["Median waktu terdanai turun ke ≤ 10 hari", "% terdanai penuh ≥ 97%"],
+    "sdg": "SDG 8.3 & 8.10: perluasan akses pembiayaan untuk seluruh pelaku usaha mikro."
+  },
+  "3": {
+    "name": "Pinjaman Kurang Terdanai",
+    "short": "Kurang Terdanai",
+    "color": "#f2a600",
+    "priority": "Tinggi",
+    "tagline": "Gagal terkumpul 100%: hanya ±5% pinjaman, tetapi menyumbang ±87% dari seluruh funding gap.",
+    "description": "Pada seluruh data: ±32 ribu pinjaman (4,8%). Median pinjaman $1.000 (2,5× segmen inti) dengan rata-rata tenor ±19 bulan. Median dana yang terkumpul hanya 38%, dan total kekurangan dana mencapai ±US$27,8 juta. Proporsi peminjam laki-laki 47%, hampir dua kali lipat porsinya di seluruh data (26%). Negara utama El Salvador, Kenya, dan Kolombia; sektor pertanian, retail, dan perumahan.",
+    "risk": "Pelaku usaha sudah mengajukan pinjaman tetapi tidak menerima modal penuh. Inilah titik kegagalan utama platform.",
+    "strategies": [
+      "Sistem peringatan dini: tandai pinjaman yang progresnya < 50% di pertengahan masa penggalangan, lalu tampilkan di halaman utama atau fitur 'hampir kedaluwarsa'.",
+      "Plafon bertahap: pecah pinjaman di atas $1.000 menjadi beberapa tahap, atau sarankan nominal lebih kecil saat pengajuan.",
+      "Batasi tenor default ≤ 12–18 bulan, kecuali untuk usaha musiman yang terdokumentasi.",
+      "Galang dana pendamping (matching fund) dari mitra korporasi/CSR untuk menutup kekurangan di sektor prioritas (SDG 17).",
+      "Evaluasi field partner dengan tingkat pinjaman kurang terdanai yang tinggi, misalnya di El Salvador dan Kolombia."
+    ],
+    "kpis": ["Porsi pinjaman tidak terdanai penuh < 4%", "Total funding gap turun 25%", "Rata-rata % dana terkumpul di segmen ini ≥ 60%"],
+    "sdg": "SDG 8.3 & SDG 17.3: memobilisasi tambahan sumber pendanaan bagi UMKM."
+  },
+  "4": {
+    "name": "Kelompok Perempuan – Tanggung Renteng",
+    "short": "Kelompok Perempuan",
+    "color": "#ee7fac",
+    "priority": "Sedang",
+    "tagline": "Pinjaman kelompok rata-rata 10 orang; nominal terbesar tetapi tetap 96% terdanai.",
+    "description": "Pada seluruh data: ±62 ribu pinjaman (9,3%). Median pinjaman $2.050 untuk rata-rata 10 peminjam (83% perempuan), tenor ±10 bulan, dengan median 38 lender. Sebanyak 95,9% terdanai penuh dengan median 12,4 hari. Negara utama Kenya, Paraguay, Mali, dan Peru.",
+    "risk": "Nominal besar membuat penggalangan lebih lama; satu anggota bermasalah dapat memengaruhi kelompok.",
+    "strategies": [
+      "Skalakan model kelompok: risiko yang ditanggung bersama membuat lender tetap percaya meski nominalnya besar.",
+      "Tampilkan dampak per orang (misalnya $2.050 ÷ 10 orang ≈ $205 per orang) agar lender melihatnya sebagai pinjaman mikro.",
+      "Jalin kemitraan dengan koperasi dan kelompok perempuan lokal sebagai field partner (SDG 5.a & SDG 17.17).",
+      "Uji pola kelompok ini untuk peminjam laki-laki individu yang sulit terdanai."
+    ],
+    "kpis": ["% terdanai penuh ≥ 97%", "Jumlah kelompok baru per kuartal", "Median waktu terdanai ≤ 10 hari"],
+    "sdg": "SDG 5.a & SDG 17.17: kemitraan dengan komunitas dan koperasi perempuan."
+  }
+}
